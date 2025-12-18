@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neon Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <!-- HEADER -->
+    <header class="app-header">
+      <h1>Neon Calculator</h1>
+      <div class="header-controls">
+        <button id="themeToggle" class="btn-ghost" aria-label="Toggle theme">🌙</button>
+        <button id="clearHistory" class="btn-ghost" title="Clear history">🧹</button>
+      </div>
+    </header>
+
+    <!-- CALCULATOR SECTION -->
+    <section class="calculator">
+
+      <!-- DISPLAY -->
+      <div class="display">
+        <div id="subDisplay" class="sub-display"></div>
+        <input id="mainDisplay" class="main-display" type="text" readonly />
+      </div>
+
+      <!-- BUTTONS GRID (updated to match CSS + JS) -->
+      <div class="buttons">
+
+        <!-- Row 1: Scientific -->
+        <button class="btn sci" data-action="func" data-func="sin">sin</button>
+        <button class="btn sci" data-action="func" data-func="cos">cos</button>
+        <button class="btn sci" data-action="func" data-func="tan">tan</button>
+        <button class="btn sci" data-action="func" data-func="sqrt">√</button>
+
+        <!-- Row 2 -->
+        <button class="btn secondary" data-action="back">DEL</button>
+        <button class="btn secondary" data-action="clear">C</button>
+        <button class="btn sci" data-action="percent">%</button>
+        <button class="btn operator" data-value="÷">÷</button>
+
+        <!-- Row 3 -->
+        <button class="btn" data-value="7">7</button>
+        <button class="btn" data-value="8">8</button>
+        <button class="btn" data-value="9">9</button>
+        <button class="btn operator" data-value="×">×</button>
+
+        <!-- Row 4 -->
+        <button class="btn" data-value="4">4</button>
+        <button class="btn" data-value="5">5</button>
+        <button class="btn" data-value="6">6</button>
+        <button class="btn operator" data-value="−">−</button>
+
+        <!-- Row 5 -->
+        <button class="btn" data-value="1">1</button>
+        <button class="btn" data-value="2">2</button>
+        <button class="btn" data-value="3">3</button>
+        <button class="btn operator" data-value="+">+</button>
+
+        <!-- Scientific (Square & Inverse) -->
+        <button class="btn sci" data-action="func" data-func="inv">1/x</button>
+        <button class="btn sci" data-action="func" data-func="pow2">x²</button>
+
+        <!-- Row 6 -->
+        <button class="btn wide" data-value="0">0</button>
+        <button class="btn" data-value=".">.</button>
+
+        <!-- Equals (double height) -->
+        <button class="btn equals" data-action="equals">=</button>
+
+      </div>
+    </section>
+
+    <!-- HISTORY PANEL -->
+    <aside class="history-pane">
+      <h2>History</h2>
+      <div id="historyList" class="history-list"></div>
+    </aside>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

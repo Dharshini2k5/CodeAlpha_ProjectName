@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Dharshini T - Software Developer & AI/ML Enthusiast">
+  <title>Dharshini T — Portfolio</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/gsap@3.12.2/dist/gsap.min.js"></script>
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <div class="brand">
+        <div class="avatar">DT</div>
+        <h1>Dharshini T</h1>
+        <p class="muted">Aspiring Software Developer</p>
+      </div>
+      <button id="collapseBtn" class="collapse-btn" title="Toggle Sidebar">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active"><i class="fas fa-home"></i> <span>Home</span></a>
+      <a href="#about" class="nav-link"><i class="fas fa-user"></i> <span>About</span></a>
+      <a href="#skills" class="nav-link"><i class="fas fa-code"></i> <span>Skills</span></a>
+      <a href="#projects" class="nav-link"><i class="fas fa-laptop-code"></i> <span>Projects</span></a>
+      <a href="#experience" class="nav-link"><i class="fas fa-briefcase"></i> <span>Experience</span></a>
+      <a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> <span>Education</span></a>
+      <a href="#certs" class="nav-link"><i class="fas fa-certificate"></i> <span>Certs</span></a>
+      <a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> <span>Contact</span></a>
+      <a href="#" id="openResume" class="nav-link"><i class="fas fa-file-pdf"></i> <span>Resume</span></a>
+    </nav>
+
+    <div class="social">
+      <a href="https://github.com/Dharshini2k5" target="_blank" rel="noopener" aria-label="GitHub">
+        <i class="fab fa-github fa-lg"></i>
+      </a>
+      <a href="https://linkedin.com/in/dharshini-t-3042k5" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <i class="fab fa-linkedin fa-lg"></i>
+      </a>
+      <a href="mailto:dharshini30042005@gmail.com" aria-label="Email">
+        <i class="fas fa-envelope fa-lg"></i>
+      </a>
+    </div>
+  </aside>
+
+  <header class="topbar" id="topbar">
+    <button id="menuBtn" class="menu-btn" aria-label="Open Menu"><i class="fas fa-bars"></i></button>
+    <div class="topbar-right">
+      <button id="themeToggle" class="theme-toggle" aria-label="Switch Theme">🌓</button>
+      <a class="btn ghost" href="assets/resume/Dharshini_Resume.pdf" download>
+        <i class="fas fa-download"></i> CV
+      </a>
+    </div>
+  </header>
+
+  <main class="content" id="content">
+
+    <section id="home" class="hero section" data-aos="fade-up">
+      <div class="hero-left">
+        <h2 class="hi">Hello, I'm <span class="accent">Dharshini T</span></h2>
+        <h3 class="typing" id="typing"></h3>
+        <p class="lead muted">
+            I am a passionate and growth-driven Computer Science Engineering student who loves designing meaningful digital experiences and building intelligent systems. 
+          <br>
+            My work focuses on crafting responsive websites, AI-driven solutions, and IoT-based applications that solve real-world problems. 
+          <br>
+            With a strong foundation in programming and modern technology, I enjoy transforming ideas into interactive, user-friendly products. 
+          <br>
+            Whether it's developing front-end interfaces, writing efficient backend logic, or experimenting with machine learning models, I love learning, exploring, and creating. 
+          <br>
+            I’m currently looking for opportunities where I can contribute, collaborate, and grow as a software developer.
+          <br>
+        </p>
+        <br>
+
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn outline" href="#contact">Contact Me</a>
+        </div>
+
+        <div class="meta-row">
+          <div><i class="fas fa-envelope accent"></i> <strong>Email</strong><div class="muted">dharshini30042005@gmail.com</div></div>
+          <div><i class="fas fa-map-marker-alt accent"></i> <strong>Location</strong><div class="muted">Perambalur, India</div></div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card glass profile-card" data-aos="zoom-in">
+          <img src="assets/profile-placeholder.jpeg" alt="Dharshini T" class="profile-img" loading="lazy">
+          <div class="card-body" style="text-align:center; margin-top:10px;">
+            <h3>Dharshini</h3>
+            <ul class="muted small-list" style="list-style:none; padding:0;">
+              <li><strong>CGPA:</strong> 8.4 (DSEC)</li>
+              <li><strong>Focus:</strong> Full Stack & AI/ML</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" data-aos="fade-up">
+      <h2>About Me</h2>
+      <p class="muted">
+        I am an aspiring Software Developer specializing in Python, Java, Web Development, UI/UX, AI/ML, and Embedded Systems. 
+        I love building practical solutions — from responsive websites to intelligent systems and hardware-integrated IoT modules. 
+      </p>
+
+      <div class="grid">
+        <div class="card glass">
+          <h3><i class="fas fa-lightbulb accent"></i> Interests</h3>
+          <ul class="muted compact-list">
+            <li>Full-stack Web Development</li>
+            <li>AI / Machine Learning</li>
+            <li>Embedded Systems & IoT</li>
+            <li>UI/UX Design</li>
+          </ul>
+        </div>
+        <div class="card glass">
+          <h3><i class="fas fa-users accent"></i> Soft Skills</h3>
+          <ul class="muted compact-list">
+            <li>Problem Solving</li>
+            <li>Team Collaboration</li>
+            <li>Design Thinking</li>
+            <li>Adaptability</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section" data-aos="fade-up">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section id="projects" class="section" data-aos="fade-up">
+      <h2>Projects</h2>
+      <p class="muted">Click on a project to view details.</p>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section id="experience" class="section" data-aos="fade-up">
+      <h2>Experience</h2>
+      <div class="timeline" id="experienceList"></div>
+    </section>
+
+    <section id="education" class="section" data-aos="fade-up">
+      <h2>Education</h2>
+      <div id="educationList" style="display: flex; flex-direction: column; gap: 20px;"></div>
+    </section>
+
+    <section id="certs" class="section" data-aos="fade-up">
+      <h2>Certifications & Workshops</h2>
+      <div id="certsList"></div> 
+    </section>
+
+    <section id="contact" class="section" data-aos="fade-up">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="card glass contact-card">
+          <h4><i class="fas fa-envelope accent"></i> Email</h4>
+          <p id="emailText">dharshini30042005@gmail.com</p>
+          <button class="btn small" id="copyEmailBtn" style="margin-top:8px;">
+            <i class="far fa-copy"></i> Copy Email
+          </button>
+        </div>
+        <div class="card glass contact-card">
+          <h4><i class="fas fa-phone accent"></i> Phone</h4>
+          <p>+91 78451 83803</p>
+          <a href="tel:+917845183803" class="btn small" style="margin-top:8px; display:inline-block;">
+            <i class="fas fa-phone-alt"></i> Call Now
+          </a>
+        </div>
+        <div class="card glass contact-card">
+           <h4><i class="fas fa-share-alt accent"></i> Socials</h4>
+           <div style="display:flex; gap:15px; margin-top:10px; font-size:24px;">
+              <a href="https://github.com/Dharshini2k5" target="_blank" class="muted"><i class="fab fa-github"></i></a>
+              <a href="https://linkedin.com/in/dharshini-t-3042k5" target="_blank" class="muted"><i class="fab fa-linkedin"></i></a>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer muted">
+      <p>Designed & Built by Dharshini T · <a href="https://github.com/Dharshini2k5" target="_blank">GitHub</a></p>
+    </footer>
+  </main>
+
+  <div id="chatbot-container" class="chatbot-container">
+    <div class="chatbot-header">
+      <div class="chatbot-title">
+        <i class="fas fa-robot"></i> AI Assistant
+      </div>
+      <button id="close-chat" class="chatbot-close"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chatbot-messages" id="chatbot-messages">
+      </div>
+    <div class="chatbot-input">
+      <input type="text" id="chat-input" placeholder="Ask about skills, projects..." />
+      <button id="chat-send"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+  
+  <button id="chatbot-toggle" class="chatbot-toggle">
+    <i class="fas fa-comment-dots"></i>
+  </button>
+
+  <div id="toast" class="toast">Email copied to clipboard!</div>
+
+  <div id="projectModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="closeProjectModal" class="modal-close" aria-label="Close">✕</button>
+      <div id="projectContent"></div>
+    </div>
+  </div>
+
+  <div id="resumeModal" class="modal" aria-hidden="true">
+    <div class="modal-inner large">
+      <button id="closeResumeModal" class="modal-close" aria-label="Close">✕</button>
+      <iframe id="resumeFrame" src="assets/resume/Dharshini_Resume.pdf" title="Resume PDF"></iframe>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

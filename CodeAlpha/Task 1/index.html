@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gorgeous Blue Gallery</title>
+
+  <!-- AOS (Animate on Scroll) CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">✨ Gorgeous Blue Gallery</div>
+
+    <div class="controls">
+      <div class="left">
+        <label class="upload-pill" title="Upload images">
+          ➕ Add Images
+          <input id="fileInput" type="file" accept="image/*" multiple hidden>
+        </label>
+
+        <div class="filter-row">
+          <button class="pill active" data-filter="all">All</button>
+          <button class="pill" data-filter="nature">Nature</button>
+          <button class="pill" data-filter="city">City</button>
+          <button class="pill" data-filter="people">People</button>
+        </div>
+      </div>
+
+      <div class="right">
+        <input id="search" class="search" placeholder="Search titles..." />
+        <button id="themeToggle" class="icon-btn" title="Toggle theme">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="masonry-wrap">
+      <div id="gallery" class="masonry" aria-live="polite"></div>
+    </section>
+
+    <div class="controls-bottom">
+      <div class="left-ctrls">
+        <button id="clearBtn" class="btn-ghost">Reset to Demo</button>
+      </div>
+
+      <div class="right-ctrls">
+        <button id="shuffleBtn" class="btn">Shuffle</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button class="lb-prev" id="lbPrev" aria-label="Previous">◀</button>
+
+    <div class="lb-stage">
+      <img id="lbImg" src="" alt="">
+      <div class="lb-caption">
+        <div id="lbTitle"></div>
+        <div class="lb-meta">
+          <span id="lbCategory"></span>
+          <div class="lb-controls">
+            <button id="lbPlay" class="pill">Play ▶</button>
+            <button id="lbPause" class="pill" style="display:none">Pause ⏸</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="lb-next" id="lbNext" aria-label="Next">▶</button>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="editModal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="editTitle">
+      <h3 id="editTitle">Edit Image</h3>
+      <label>Title</label>
+      <input id="edit_title" type="text">
+      <label>Category</label>
+      <select id="edit_category">
+        <option value="nature">Nature</option>
+        <option value="city">City</option>
+        <option value="people">People</option>
+      </select>
+
+      <div class="modal-actions">
+        <button id="saveEdit" class="btn">Save</button>
+        <button id="cancelEdit" class="btn-ghost">Cancel</button>
+        <button id="deleteImage" class="btn-danger">Delete</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Template for a card -->
+  <template id="cardTpl">
+    <article class="card" draggable="true" tabindex="0" data-id="">
+      <div class="card-media">
+        <img class="card-img" src="" alt="" loading="lazy">
+      </div>
+      <div class="card-meta">
+        <h4 class="card-title"></h4>
+        <div class="card-cat"></div>
+      </div>
+      <div class="card-actions">
+        <button class="icon edit" title="Edit">✏️</button>
+        <button class="icon delete" title="Delete">🗑️</button>
+        <button class="icon drag-handle" title="Drag to reorder">☰</button>
+      </div>
+    </article>
+  </template>
+
+  <!-- GSAP (animation engine) and AOS script -->
+  <script src="https://unpkg.com/gsap@3.12.2/dist/gsap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Main script -->
+  <script src="script.js"></script>
+</body>
+</html>
